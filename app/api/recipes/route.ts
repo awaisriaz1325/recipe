@@ -13,5 +13,9 @@ export function GET(request: NextRequest) {
     );
   }
 
-  return Response.json({ count: recipes.length, recipes });
+  return Response.json({
+    author: "M. Awais Riaz (FA23-BCS-060)",
+    count: recipes.length,
+    recipes,
+  });
 }

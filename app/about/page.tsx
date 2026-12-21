@@ -32,6 +32,10 @@ export default function AboutPage() {
             Desi Recipe Book puts these dishes in one place, with clear
             quantities and short steps that a beginner can follow.
           </p>
+          <p className="mt-3 text-stone-700">
+            The website is a project by{" "}
+            <strong>M. Awais Riaz (FA23-BCS-060)</strong>.
+          </p>
         </section>
 
         <section>

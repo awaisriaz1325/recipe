@@ -1,3 +1,4 @@
+// Author: M. Awais Riaz (FA23-BCS-060)
 import data from "@/data/recipes.json";
 
 export type Ingredient = {

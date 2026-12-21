@@ -5,7 +5,10 @@ export default function Header() {
     <header className="border-b border-stone-200 bg-white">
       <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-4 py-4">
         <Link href="/" className="text-xl font-bold text-emerald-800">
-          Desi Recipe Book
+          Desi Recipe Book{" "}
+          <span className="whitespace-nowrap text-sm font-medium text-stone-600">
+            by M. Awais Riaz
+          </span>
         </Link>
         <nav className="flex flex-wrap gap-x-5 gap-y-1 text-sm font-medium text-stone-700">
           <Link href="/" className="hover:text-emerald-700">

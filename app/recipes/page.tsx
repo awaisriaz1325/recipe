@@ -1,3 +1,4 @@
+// Author: M. Awais Riaz (FA23-BCS-060)
 import type { Metadata } from "next";
 import RecipeBrowser from "@/components/RecipeBrowser";
 import { getRecipes } from "@/lib/recipes";

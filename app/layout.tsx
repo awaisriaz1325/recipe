@@ -11,10 +11,11 @@ const geist = Geist({
 
 export const metadata: Metadata = {
   title: {
-    default: "Desi Recipe Book",
-    template: "%s | Desi Recipe Book",
+    default: "Desi Recipe Book by Awais Riaz",
+    template: "%s | Awais Riaz Recipe Book",
   },
   description: "A small collection of Pakistani home recipes.",
+  authors: [{ name: "M. Awais Riaz" }],
 };
 
 export default function RootLayout({

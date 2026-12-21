@@ -19,7 +19,7 @@ export default function HomePage() {
       </p>
 
       <section className="mt-8 rounded-lg bg-emerald-800 p-6 text-white sm:p-8">
-        <p className="text-sm text-emerald-100">Recipe of the day</p>
+        <p className="text-sm text-emerald-100">Awais&apos;s recipe of the day</p>
         <h2 className="mt-1 text-2xl font-bold">{today.title}</h2>
         <p className="mt-2 max-w-xl text-emerald-50">{today.description}</p>
         <Link
