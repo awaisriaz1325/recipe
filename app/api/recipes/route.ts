@@ -1,5 +1,6 @@
 import type { NextRequest } from "next/server";
 import { z } from "zod";
+import { rateLimit } from "@/lib/rate-limit";
 import { getRecipes } from "@/lib/recipes";
 
 const categories = ["main", "rice", "breakfast", "snack", "dessert", "drink"] as const;
@@ -12,6 +13,9 @@ const querySchema = z.strictObject({
 // GET /api/recipes
 // GET /api/recipes?category=snack
 export function GET(request: NextRequest) {
+  const limited = rateLimit(request, "recipes", 30);
+  if (limited) return limited;
+
   const query = querySchema.safeParse(
     Object.fromEntries(request.nextUrl.searchParams)
   );
