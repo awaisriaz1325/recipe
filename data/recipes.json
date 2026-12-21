@@ -1,0 +1,183 @@
+[
+  {
+    "id": "chicken-karahi",
+    "title": "Chicken Karahi",
+    "category": "Main",
+    "description": "Chicken cooked in tomatoes, ginger and green chillies until the oil separates.",
+    "minutes": 50,
+    "servings": 4,
+    "ingredients": [
+      { "name": "chicken, cut in pieces", "quantity": 1, "unit": "kg" },
+      { "name": "tomatoes, halved", "quantity": 6, "unit": "" },
+      { "name": "cooking oil", "quantity": 0.5, "unit": "cup" },
+      { "name": "ginger garlic paste", "quantity": 2, "unit": "tbsp" },
+      { "name": "green chillies", "quantity": 5, "unit": "" },
+      { "name": "crushed black pepper", "quantity": 1, "unit": "tsp" },
+      { "name": "salt", "quantity": null, "unit": "to taste" }
+    ],
+    "steps": [
+      "Heat the oil in a karahi and fry the chicken on high heat until it changes colour.",
+      "Add the ginger garlic paste and salt, and fry for 2 minutes.",
+      "Place the tomatoes on top, cover and cook for 10 minutes. Remove the tomato skins.",
+      "Mash the tomatoes and cook on high heat until the oil separates.",
+      "Add black pepper and green chillies, simmer for 5 minutes and serve with naan."
+    ]
+  },
+  {
+    "id": "chicken-biryani",
+    "title": "Chicken Biryani",
+    "category": "Rice",
+    "description": "Layers of spiced chicken masala and basmati rice, finished on dum.",
+    "minutes": 90,
+    "servings": 6,
+    "ingredients": [
+      { "name": "basmati rice", "quantity": 750, "unit": "g" },
+      { "name": "chicken, cut in pieces", "quantity": 1, "unit": "kg" },
+      { "name": "yogurt", "quantity": 1, "unit": "cup" },
+      { "name": "onions, sliced", "quantity": 3, "unit": "" },
+      { "name": "tomatoes, chopped", "quantity": 4, "unit": "" },
+      { "name": "biryani masala", "quantity": 3, "unit": "tbsp" },
+      { "name": "cooking oil", "quantity": 0.75, "unit": "cup" },
+      { "name": "salt", "quantity": null, "unit": "to taste" }
+    ],
+    "steps": [
+      "Soak the rice for 30 minutes, then boil it in salted water until it is about 70% cooked. Drain.",
+      "Fry the onions in oil until golden and set half of them aside.",
+      "Add chicken, tomatoes, yogurt and biryani masala. Cook until the chicken is tender.",
+      "Layer the rice over the chicken and top with the fried onions.",
+      "Cover tightly and leave on very low heat for 15 minutes before mixing gently."
+    ]
+  },
+  {
+    "id": "daal-tarka",
+    "title": "Daal Tarka",
+    "category": "Main",
+    "description": "Everyday yellow lentils with a hot garlic and cumin tarka.",
+    "minutes": 40,
+    "servings": 4,
+    "ingredients": [
+      { "name": "masoor daal", "quantity": 1, "unit": "cup" },
+      { "name": "moong daal", "quantity": 0.5, "unit": "cup" },
+      { "name": "water", "quantity": 5, "unit": "cups" },
+      { "name": "turmeric", "quantity": 0.5, "unit": "tsp" },
+      { "name": "garlic cloves, sliced", "quantity": 4, "unit": "" },
+      { "name": "cumin seeds", "quantity": 1, "unit": "tsp" },
+      { "name": "ghee", "quantity": 3, "unit": "tbsp" },
+      { "name": "salt", "quantity": null, "unit": "to taste" }
+    ],
+    "steps": [
+      "Wash both lentils and boil them with water, turmeric and salt for about 30 minutes.",
+      "Stir well until the daal becomes smooth.",
+      "Heat the ghee in a small pan and fry the garlic and cumin until golden.",
+      "Pour the tarka over the daal and serve with boiled rice."
+    ]
+  },
+  {
+    "id": "aloo-paratha",
+    "title": "Aloo Paratha",
+    "category": "Breakfast",
+    "description": "Flatbread stuffed with spicy mashed potato, best eaten with yogurt.",
+    "minutes": 45,
+    "servings": 4,
+    "ingredients": [
+      { "name": "whole wheat flour", "quantity": 2, "unit": "cups" },
+      { "name": "potatoes, boiled", "quantity": 4, "unit": "" },
+      { "name": "green chillies, chopped", "quantity": 2, "unit": "" },
+      { "name": "coriander leaves, chopped", "quantity": 0.25, "unit": "cup" },
+      { "name": "red chilli flakes", "quantity": 1, "unit": "tsp" },
+      { "name": "ghee for frying", "quantity": 4, "unit": "tbsp" },
+      { "name": "salt", "quantity": null, "unit": "to taste" }
+    ],
+    "steps": [
+      "Knead the flour with water into a soft dough and rest it for 15 minutes.",
+      "Mash the potatoes and mix in the chillies, coriander, chilli flakes and salt.",
+      "Roll out a ball of dough, place some filling in the centre, seal it and roll again.",
+      "Cook on a hot tawa with ghee until both sides are golden brown."
+    ]
+  },
+  {
+    "id": "chana-chaat",
+    "title": "Chana Chaat",
+    "category": "Snack",
+    "description": "Quick chickpea salad with onion, tomato and tamarind chutney.",
+    "minutes": 15,
+    "servings": 3,
+    "ingredients": [
+      { "name": "boiled chickpeas", "quantity": 2, "unit": "cups" },
+      { "name": "potato, boiled and cubed", "quantity": 1, "unit": "" },
+      { "name": "onion, chopped", "quantity": 1, "unit": "" },
+      { "name": "tomato, chopped", "quantity": 1, "unit": "" },
+      { "name": "tamarind chutney", "quantity": 3, "unit": "tbsp" },
+      { "name": "chaat masala", "quantity": 1, "unit": "tsp" }
+    ],
+    "steps": [
+      "Put the chickpeas, potato, onion and tomato in a large bowl.",
+      "Add the tamarind chutney and chaat masala and mix well.",
+      "Chill for a few minutes and serve."
+    ]
+  },
+  {
+    "id": "vegetable-pakora",
+    "title": "Vegetable Pakora",
+    "category": "Snack",
+    "description": "Crispy gram flour fritters for rainy days and iftar.",
+    "minutes": 30,
+    "servings": 4,
+    "ingredients": [
+      { "name": "gram flour (besan)", "quantity": 1.5, "unit": "cups" },
+      { "name": "onions, sliced", "quantity": 2, "unit": "" },
+      { "name": "potato, thinly sliced", "quantity": 1, "unit": "" },
+      { "name": "spinach, chopped", "quantity": 1, "unit": "cup" },
+      { "name": "red chilli powder", "quantity": 1, "unit": "tsp" },
+      { "name": "water", "quantity": 0.75, "unit": "cup" },
+      { "name": "salt", "quantity": null, "unit": "to taste" },
+      { "name": "oil", "quantity": null, "unit": "for deep frying" }
+    ],
+    "steps": [
+      "Mix the gram flour, chilli powder and salt, then add water to make a thick batter.",
+      "Stir in the onions, potato and spinach.",
+      "Drop spoonfuls into hot oil and fry on medium heat until golden and crisp.",
+      "Drain on paper and serve with green chutney."
+    ]
+  },
+  {
+    "id": "kheer",
+    "title": "Kheer",
+    "category": "Dessert",
+    "description": "Slow-cooked rice pudding with cardamom and almonds.",
+    "minutes": 75,
+    "servings": 6,
+    "ingredients": [
+      { "name": "full cream milk", "quantity": 1.5, "unit": "litres" },
+      { "name": "rice, soaked and crushed", "quantity": 0.5, "unit": "cup" },
+      { "name": "sugar", "quantity": 0.75, "unit": "cup" },
+      { "name": "green cardamom pods", "quantity": 4, "unit": "" },
+      { "name": "almonds, sliced", "quantity": 2, "unit": "tbsp" }
+    ],
+    "steps": [
+      "Bring the milk to a boil with the cardamom pods.",
+      "Add the rice and cook on low heat for about 50 minutes, stirring often so it does not stick.",
+      "Add the sugar and cook for 10 more minutes until thick.",
+      "Pour into a bowl, top with almonds and serve chilled."
+    ]
+  },
+  {
+    "id": "doodh-patti",
+    "title": "Doodh Patti Chai",
+    "category": "Drink",
+    "description": "Strong tea brewed in milk only, without water.",
+    "minutes": 10,
+    "servings": 2,
+    "ingredients": [
+      { "name": "milk", "quantity": 2, "unit": "cups" },
+      { "name": "black tea leaves", "quantity": 2, "unit": "tsp" },
+      { "name": "sugar", "quantity": 3, "unit": "tsp" },
+      { "name": "green cardamom pods", "quantity": 2, "unit": "" }
+    ],
+    "steps": [
+      "Heat the milk with the cardamom until it starts to boil.",
+      "Add the tea leaves and sugar and simmer for 4 to 5 minutes.",
+      "Strain into cups and serve hot."
+    ]
+  }
+]
