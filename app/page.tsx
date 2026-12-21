@@ -11,7 +11,7 @@ export default function HomePage() {
   return (
     <>
       <h1 className="text-3xl font-bold sm:text-4xl">
-        Pakistani recipes for everyday cooking
+        Simple Pakistani recipes for everyday cooking
       </h1>
       <p className="mt-3 max-w-2xl text-stone-600">
         Pick a dish, set how many people you are cooking for, and the
