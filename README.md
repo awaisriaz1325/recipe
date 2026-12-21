@@ -27,5 +27,7 @@ The home page is generated at build time, so redeploy after changing the value o
 | `/` | Home page with the recipe of the day |
 | `/recipes` | All recipes with search and category filter |
 | `/recipes/[id]` | Recipe details with a servings counter |
-| `/about` | About the project |
+| `/categories` | Recipes grouped by category |
+| `/tips` | Cooking tips and measurements |
+| `/about` | About us page |
 | `/api/recipes` | Recipes as JSON, optional `?category=snack` |

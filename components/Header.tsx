@@ -7,12 +7,18 @@ export default function Header() {
         <Link href="/" className="text-xl font-bold text-emerald-800">
           Desi Recipe Book
         </Link>
-        <nav className="flex gap-6 text-sm font-medium text-stone-700">
+        <nav className="flex flex-wrap gap-x-5 gap-y-1 text-sm font-medium text-stone-700">
           <Link href="/" className="hover:text-emerald-700">
             Home
           </Link>
           <Link href="/recipes" className="hover:text-emerald-700">
             Recipes
+          </Link>
+          <Link href="/categories" className="hover:text-emerald-700">
+            Categories
+          </Link>
+          <Link href="/tips" className="hover:text-emerald-700">
+            Tips
           </Link>
           <Link href="/about" className="hover:text-emerald-700">
             About
