@@ -31,3 +31,4 @@ The home page is generated at build time, so redeploy after changing the value o
 | `/tips` | Cooking tips and measurements |
 | `/about` | About us page |
 | `/api/recipes` | Recipes as JSON, optional `?category=snack` |
+| `/api/admin/status` | Site settings, needs `Authorization: Bearer <ADMIN_TOKEN>` |
